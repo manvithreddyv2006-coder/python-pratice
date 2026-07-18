@@ -1,0 +1,68 @@
+# Write a program to calculate tax and total cost
+# 1. Ask for inputs
+Item_name = input("Enter item name: ")
+Price = float(input("Enter price: "))
+Quantity = int(input("Enter quantity: "))
+
+# 2. Calculate Subtotal
+subtotal = Price * Quantity
+
+# 3. Calculate Tax (5%) and Total
+Tax = subtotal * 0.05
+Total_Cost = subtotal + Tax
+
+# 4. Print the Receipt
+print("\n----- RECEIPT -----")
+print("Item Name :", Item_name)
+print("Price     :", Price)
+print("Quantity  :", Quantity)
+print("Subtotal  :", subtotal)
+print("Tax (5%)  :", Tax)
+print("Total Cost:", Total_Cost)
+
+
+
+
+#python age calculator
+Birth_year = int(input("Enter your birth year : "))
+while True :
+   Current_year = 2026
+   age=Current_year - Birth_year
+   print("Age: ",age)
+   if Birth_year>=2026:
+       break
+
+
+
+
+# Number geussing game
+Current_year = 2026
+
+while True:
+    birth = input("Enter your birth year (or type 'exit'): ")
+
+    if birth.lower() == "exit":
+        print("Goodbye!")
+        break
+
+    Birth_year = int(birth)
+    age = Current_year - Birth_year
+    print("Your Age:", age)
+
+
+# Exercise 1.2: Age Calculator
+# Calculate current age based on birth year
+
+import datetime
+
+# 1. Ask for Birth Year
+birthyear = int(input("Birth year: "))
+
+# 2. Get Current Year
+Currentyear = datetime.date.today().year
+
+# 3. Calculate Age
+Age = Currentyear - birthyear
+
+# 4. Print the result
+print(f"You are approximately {Age} years old.")
