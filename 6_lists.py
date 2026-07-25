@@ -93,3 +93,17 @@ largest = max(numbers)
 numbers.remove(largest)
 
 print(max(numbers))
+
+#lists
+data = [1, 2, 2, 3, 4, 2]
+d=data.count(2)
+print(d)
+a = [1, 2, 3]
+b = [4, 5, 6]
+c=a+ b
+print(c)
+items = [1, 2, 2, 3, 4, 4, 5]
+items.reverse()
+i=list(set(items))
+print(i)
+print(items)

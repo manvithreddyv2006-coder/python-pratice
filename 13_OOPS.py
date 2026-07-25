@@ -164,69 +164,7 @@ def apply_discount(price , discount):
     
     return price - (price * discount / 100)
     print(apply_discount(74.5, 20.0))
-#for loops
-for i in range(1,11):
-    print(i)
-for i in range(1,11):
-    print(i *(i*i))
-for ch in "python":
-    print(ch)
-sum=0
-for sum in range(1, 101):
-    total=+1
-    print(sum)
-n = 5
-fact = 1
-for i in range(1, n + 1):
-    fact *= i
-print(fact)
-for i in range(1000):
-    x='its me '
-    print(f"{i}. {x}",end="")
-num=[1,2,3,4,5]
-for i in reversed(num):
-    print(i,end="")
-#boolas
-print(5>2)
-#lists
-#reverse a list
-a=[1,2,3,4,5,6,7,8,9,0]
-a.sort(reverse=True)
-print(a)
-print(len(a))
-b=[11,12,13,14,15,16,17,18,19,20]
-a.extend(b)
-print(a)
-a=[1,2,3,4,5]
-A=[6,7,8,9,0]
-a.extend(A)
-print(a)
-#using list create even odd num in diff lists
-even=[]
-odd=[]
-for i in range(1,101):
-    if i % 2 == 0:
-        even.append(i)
-    else:
-        odd.append(i)
-print(even)
-print(odd)
-m=A.copy()
-print(m)
-#pattrerns
-for i in range(9,0,-1):
-    for j in range( i+1):
-        print("*",end="")
-    print()
-#oops
-x="veeradimmu"
-y="manvithreddy"
-z= 19
-print("first name : " + x)
-print("name : " + y)
-print("age :" , z)
-x=[1,2,3,4,5,6,7,8,9]
-print(x[1])
+
 #this is us-using opps concept
 class manvith:
     def __init__(self, name, age, marks):
@@ -269,39 +207,3 @@ def divide(a, b):
     return a / b
 
 
-while True:
-    print("\n===== CALCULATOR =====")
-    print("1. Addition")
-    print("2. Subtraction")
-    print("3. Multiplication")
-    print("4. Division")
-    print("5. Exit")
-
-    choice = input("Enter your choice (1-5): ")
-
-    if choice == "5":
-        print("Thank you for using the calculator!")
-        break
-
-    if choice in ["1", "2", "3", "4"]:
-        try:
-            num1 = float(input("Enter first number: "))
-            num2 = float(input("Enter second number: "))
-
-            if choice == "1":
-                print("Result =", add(num1, num2))
-
-            elif choice == "2":
-                print("Result =", subtract(num1, num2))
-
-            elif choice == "3":
-                print("Result =", multiply(num1, num2))
-
-            elif choice == "4":
-                print("Result =", divide(num1, num2))
-
-        except ValueError:
-            print("Please enter valid numbers!")
-
-    else:
-        print("Invalid choice! Please select from 1 to 5.")
